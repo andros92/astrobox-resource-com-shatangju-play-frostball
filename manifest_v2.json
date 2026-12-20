@@ -31,54 +31,114 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.0.0",
-      "file_name": "downloads/企鹅大战-RedmiWatch5-eSIM-6-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/企鹅大战-Redmi-1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复向右拖动时误暂停的问题。横拖走位，松手投球，点「暂停」可中断比赛。"
+        }
+      ]
     },
     "xmrw5xring": {
-      "version": "1.0.0",
-      "file_name": "downloads/企鹅大战-RedmiWatch5-eSIM-6-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/企鹅大战-Redmi-1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复向右拖动时误暂停的问题。横拖走位，松手投球，点「暂停」可中断比赛。"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.0.0",
-      "file_name": "downloads/企鹅大战-RedmiWatch5-eSIM-6-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/企鹅大战-Redmi-1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复向右拖动时误暂停的问题。横拖走位，松手投球，点「暂停」可中断比赛。"
+        }
+      ]
     },
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/企鹅大战-手环9-10-11-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/企鹅大战-小屏-1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复向右拖动时误暂停的问题。横拖走位，松手投球，点「暂停」可中断比赛。"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/企鹅大战-手环9-10-11-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/企鹅大战-小屏-1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复向右拖动时误暂停的问题。横拖走位，松手投球，点「暂停」可中断比赛。"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/企鹅大战-手环9Pro-10Pro-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/企鹅大战-Pro-1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复向右拖动时误暂停的问题。横拖走位，松手投球，点「暂停」可中断比赛。"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/企鹅大战-手环9-10-11-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/企鹅大战-小屏-1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复向右拖动时误暂停的问题。横拖走位，松手投球，点「暂停」可中断比赛。"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/企鹅大战-手环9-10-11-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/企鹅大战-小屏-1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复向右拖动时误暂停的问题。横拖走位，松手投球，点「暂停」可中断比赛。"
+        }
+      ]
     },
     "xmb9": {
-      "version": "1.0.0",
-      "file_name": "downloads/企鹅大战-手环9-10-11-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/企鹅大战-小屏-1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复向右拖动时误暂停的问题。横拖走位，松手投球，点「暂停」可中断比赛。"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/企鹅大战-手环9Pro-10Pro-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/企鹅大战-Pro-1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "修复向右拖动时误暂停的问题。横拖走位，松手投球，点「暂停」可中断比赛。"
+        }
+      ]
     }
   },
   "ext": {}
