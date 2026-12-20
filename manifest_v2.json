@@ -1,0 +1,85 @@
+{
+  "item": {
+    "id": "com.shatangju.play.frostball",
+    "restype": "quick_app",
+    "name": "企鹅大战",
+    "description": "十颗球，两边场地。别只盯着手里的球，对面打回来的那一颗可能先把你撞倒。\n\n下半场按住取球，横拖找角度，松手投出。蓄满力会打出金色高速球，想躲球就拖动上半场。倒计时结束时场上球少的一方获胜。五名选手各有所长，选好角色，连战四位对手争夺奖杯。\n\n改编自 Penguin Wars。\n\n游戏免费，首次游玩需下载同名安卓同步器，解锁一次后可离线游玩。\n\n首次激活\n1. 打开腕上游戏，按提示下载《企鹅大战》同步器，先转存到自己的网盘再下载。\n2. 断开其他管理工具的设备连接，保持小米运动健康在后台连接手环或手表。\n3. 打开同步器，允许通信权限，点击「解锁游戏」。未弹出授权时可点「申请权限」。\n预览为模拟器游戏画面。",
+    "preview": [
+      "media/shot0.png",
+      "media/shot1.png",
+      "media/shot2.png",
+      "media/shot3.png",
+      "media/shot4.png",
+      "media/shot5.png",
+      "media/shot6.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "17609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "安卓同步器（请先转存）",
+      "url": "https://pan.quark.cn/s/2aef372e7c51",
+      "icon": "download"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/企鹅大战-RedmiWatch5-eSIM-6-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/企鹅大战-RedmiWatch5-eSIM-6-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/企鹅大战-RedmiWatch5-eSIM-6-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/企鹅大战-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/企鹅大战-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/企鹅大战-手环9Pro-10Pro-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/企鹅大战-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/企鹅大战-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/企鹅大战-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/企鹅大战-手环9Pro-10Pro-1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
